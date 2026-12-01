@@ -1,3 +1,4 @@
+# Forecasting Student Scores with Linear Regression Analysis
 ## Overview
 This project predicts student academic performance using machine learning regression algorithms. Historical student data is analyzed to forecast future scores, helping educators identify at-risk students and improve learning outcomes.
 
